@@ -8,6 +8,12 @@ Current workflow is as follows.
  5. Test it
  6. ...
 
+#Daily Runthrough
+ 1. Check Trello board
+ 2. Set the Daily goal
+ 3. Review tickets
+ 4. Before ending the day, assess blockers
+
 #Ticket Review
 All tickets in the "Needs Review" need to be reviewed
  1. Open ticket
