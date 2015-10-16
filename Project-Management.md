@@ -10,11 +10,11 @@ Current workflow is as follows.
 
 #Ticket Review
 All tickets in the "Needs Review" need to be reviewed
-1. Open ticket
-2. Put it in "In Review"
-3. Be clear to the approval of the ticket
-4. Once approved move to "Done"
-5. If not approved, state why then move back to "ToDo"
+ 1. Open ticket
+ 2. Put it in "In Review"
+ 3. Be clear to the approval of the ticket
+ 4. Once approved move to "Done"
+ 5. If not approved, state why then move back to "ToDo"
 
 
 
