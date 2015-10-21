@@ -14,7 +14,7 @@
 * If you have a question or a blocker concerning your ticket, leave a comment on the ticket directed to the member you're asking.
 
 ###Reference Materials
-* All Documentation can be found in the “Project Documentation” list
+* All Documentation can be found in the “**Project Documentation**” list
 * If you have questions about design or need direction, refer to the **DesignDocument.odt** and other reference material provided.
 
 #GitHub
